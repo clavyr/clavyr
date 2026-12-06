@@ -1,0 +1,5 @@
+versao 9.2
+link https://github.com/clavyr/clavyr
+- Ban inteligente embutido no ban normal.
+- Verificação de atualizações do Clavyr e do mIRC (janela @Atualizar).
+- Desbanir a si mesmo pelo ChanServ ou X.
