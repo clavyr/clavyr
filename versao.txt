@@ -1,5 +1,18 @@
-versao 9.2
-link https://github.com/clavyr/clavyr
-- Ban inteligente embutido no ban normal.
-- Verificação de atualizações do Clavyr e do mIRC (janela @Atualizar).
-- Desbanir a si mesmo pelo ChanServ ou X.
+versao 9.6
+link https://github.com/clavyr/clavyr/releases/latest
+- Pontes (/pontes): nos canais ligados a outras plataformas (WhatsApp, Telegram, Discord e outras) pelo InterIRC Relay Chat, os nicks do relay não contam como clones nem como join flood, e o ban automático pega só o nick do relay, sem derrubar a ponte.
+- Nova rede InterIRC, com login por SASL.
+- O Status e as janelas abrem maximizados, e a lista de nicks tem a mesma largura em todos os canais.
+- Whois todo em português, na janela onde foi pedido, com o nível de IRCop identificado corretamente nas redes com UnrealIRCd 6.
+- Proteção de flood refeita: conta só as falas dos últimos segundos, sem somar falas antigas, e ganhou o flood de volume, que pega quem cola textos grandes.
+- Novas proteções contra capacitismo e homofobia, ao lado da de racismo.
+- As listas de palavras comparam a palavra ou a expressão inteira, sem pegar pedaço de outra palavra.
+- Proteção Exclusiva do canal (/protcanal) refeita igual às Proteções de Canal gerais, e com acesso pelo menu Comandos - Proteger - Canal.
+- Kick de reincidência: o segundo kick avisa que, se continuar, será ban.
+- Motivos de kick e ban e mensagens do mIRC (kick, modos, troca de nick e tópico) em português.
+- O mIRC pergunta se aceita o certificado de servidores SSL com certificado próprio, em vez de recusar sem avisar.
+- Undernet conecta pelo servidor de Miami, mais perto do Brasil.
+- Primeira configuração mais simples: sem a pergunta do e-mail, e com a Autoidentificação já ligada para quem informa a senha.
+- Notify List desligada ao abrir o mIRC.
+- O Clavyr agora exige o mIRC 7.86 ou superior.
+- O aviso de versão nova lê o arquivo de novidades inteiro (antes lia só o começo).
