@@ -1,8 +1,9 @@
-versao 9.7
+versao 9.8
 link https://github.com/clavyr/clavyr/releases/latest
-- A opção Clavyr do menu do canal e a mensagem de quit padrão agora divulgam o script com o endereço do site.
-- O quit personalizado sai com o seu texto seguido de "· Clavyr".
-- Os motivos de kick foram enxugados para uma frase em português e uma em inglês.
-- Os nomes aleatórios (/nome on) foram trocados por cinco frases curtas de divulgação do Clavyr.
-- Piadas e quotes foram revisados.
-- Os pensamentos agora vêm de uma frase ao acaso da Wikiquote e, sem internet, da lista local, que ganhou os nomes dos autores corrigidos.
+- O Clavyr ganhou o ban por conta: pela lista de nicks (Controle - Ban - Por conta) ou pelo novo comando /bconta, a pessoa é banida pela conta do NickServ e continua banida mesmo trocando de IP ou de nick.
+- O /iphost agora mostra o seu IP público real e o IP local da sua rede de casa.
+- O /aquit sai de todas as redes e fecha as janelas de canal e de PV, deixando os Status abertos para leitura.
+- O Clavyr agora responde ao CTCP VERSION com o próprio nome e versão.
+- O quit sem mensagem voltou a sair com o endereço do site.
+- Os campos vazios dos dialogs mostram um exemplo em cinza, e nas listas o Enter passa a adicionar o item.
+- Foram retirados os últimos restos das antigas DLLs e corrigidas explicações na janela de atalhos (F9).
