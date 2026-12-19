@@ -1,9 +1,6 @@
-versao 9.8
+versao 9.9
 link https://github.com/clavyr/clavyr/releases/latest
-- O Clavyr ganhou o ban por conta: pela lista de nicks (Controle - Ban - Por conta) ou pelo novo comando /bconta, a pessoa é banida pela conta do NickServ e continua banida mesmo trocando de IP ou de nick.
-- O /iphost agora mostra o seu IP público real e o IP local da sua rede de casa.
-- O /aquit sai de todas as redes e fecha as janelas de canal e de PV, deixando os Status abertos para leitura.
-- O Clavyr agora responde ao CTCP VERSION com o próprio nome e versão.
-- O quit sem mensagem voltou a sair com o endereço do site.
-- Os campos vazios dos dialogs mostram um exemplo em cinza, e nas listas o Enter passa a adicionar o item.
-- Foram retirados os últimos restos das antigas DLLs e corrigidas explicações na janela de atalhos (F9).
+- O novo comando /pato (Caça ao Pato) responde sozinho ao jogo do pato nos canais escolhidos, atirando ou fazendo amizade quando o bot do jogo solta o pato.
+- O antigo Palavras de Alerta virou Recados e Alertas (/alertas), com a lista de palavras de alerta, a opção de recados e os botões Aplicar, Ajuda e Fechar.
+- A nova janela de recados (/recados) guarda as menções ao seu nick e às suas palavras de alerta feitas nos canais que você não estava olhando e, no away, também os PVTs, kicks, bans e mudanças nos seus modos.
+- O /quitall passa a funcionar como outro nome para o /aquit.
