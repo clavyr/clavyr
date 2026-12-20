@@ -1,8 +1,10 @@
-versao 9.91
+versao 9.92
 link https://github.com/clavyr/clavyr/releases/latest
-- A Caça ao Pato (/pato) foi refeita: o Geral liga a caça em todas as redes e canais e, com ele desligado, cada canal tem a sua configuração, numa lista onde dá para ver e remover os canais.
-- Foi corrigido um erro em que uma mensagem só com um número ia parar na janela de recados como se fosse uma menção.
-- O comando /pato (Caça ao Pato) responde sozinho ao jogo do pato, atirando ou fazendo amizade quando o bot do jogo solta o pato.
-- O antigo Palavras de Alerta virou Recados e Alertas (/alertas), com a lista de palavras de alerta, a opção de recados e os botões Aplicar, Ajuda e Fechar.
-- A nova janela de recados (/recados) guarda as menções ao seu nick e às suas palavras de alerta feitas nos canais que você não estava olhando e, no away, também os PVTs, kicks, bans e mudanças nos seus modos.
-- O /quitall passa a funcionar como outro nome para o /aquit.
+- O Clavyr agora tem suporte ao bouncer ZNC: ele percebe sozinho quando a conexão é por um ZNC e abre a janela Bouncer da rede (ex: @Bouncer BrasIRC), com os dados da conexão e um menu específico com várias opções do bouncer ZNC (como replay, mudar whois etc) dentro dessa janela (/bouncer)
+- O novo dialog Bouncer (/bouncerconf), no Status e em Comandos, guarda os dados do seu bouncer e conecta nele sem você precisar montar o comando, e a senha fica criptografada.
+- As proteções e as respostas automáticas não agem mais sobre as mensagens antigas que o bouncer entrega quando você conecta.
+- Com conexão por bouncer, o tempo do away não recomeça mais do zero ao reconectar, e o F7 avisa quando você já está away.
+- O novo comando /lido (ou Shift+F2) tira o destaque de todas as janelas com conversa nova, em todas as redes.
+- O novo comando /entregar guarda um recado para um nick e entrega em PVT quando ele aparecer na mesma rede.
+- O Editor de Logs (/logs) agora pode guardar os logs dos anos anteriores em pastas separadas por ano.
+- Na janela de recados, o duplo clique em qualquer parte do recado leva ao canal certo.
